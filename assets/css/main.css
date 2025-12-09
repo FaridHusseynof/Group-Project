@@ -230,6 +230,278 @@ header .containerHeader .headerSecond nav ul li a {
   border: none;
 }
 
+#team {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Mulish";
+  gap: 35px;
+}
+#team .team-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#team .team-text span {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 16px;
+  color: #ADB5BD;
+  margin-bottom: 8px;
+}
+#team .team-text h1 {
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 48px;
+  color: black;
+}
+#team .team-cards {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+#team .team-cards .prisendt {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 15px;
+}
+#team .team-cards .prisendt .top {
+  width: 60%;
+}
+#team .team-cards .prisendt .top img {
+  width: 80%;
+}
+#team .team-cards .prisendt .bottom {
+  width: 85%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+#team .team-cards .prisendt .bottom .text h4 {
+  line-height: 22px;
+  font-size: 18px;
+  font-weight: 500;
+  color: rgb(128, 128, 128);
+}
+#team .team-cards .prisendt .bottom .text span {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #CCCCCC;
+}
+#team .team-cards .prisendt .bottom .text p {
+  padding-top: 20px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27px;
+  color: rgb(128, 128, 128);
+}
+#team .team-cards .prisendt .bottom .icon {
+  font-size: 25px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+#team .team-cards .prisendt .bottom .icon a {
+  padding: 9px 7px;
+  color: rgb(128, 128, 128);
+  border-radius: 50%;
+  text-decoration: none;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+#team .team-cards .coo {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 15px;
+}
+#team .team-cards .coo .top {
+  width: 60%;
+}
+#team .team-cards .coo .top img {
+  width: 80%;
+}
+#team .team-cards .coo .bottom {
+  width: 85%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+#team .team-cards .coo .bottom .text h4 {
+  line-height: 22px;
+  font-size: 18px;
+  font-weight: 500;
+  color: rgb(128, 128, 128);
+}
+#team .team-cards .coo .bottom .text span {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #CCCCCC;
+}
+#team .team-cards .coo .bottom .text p {
+  padding-top: 20px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27px;
+  color: rgb(128, 128, 128);
+}
+#team .team-cards .coo .bottom .icon {
+  font-size: 25px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+#team .team-cards .coo .bottom .icon a {
+  padding: 9px 7px;
+  color: rgb(128, 128, 128);
+  border-radius: 50%;
+  text-decoration: none;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+#team .team-cards .marketing {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 15px;
+}
+#team .team-cards .marketing .top {
+  width: 60%;
+}
+#team .team-cards .marketing .top img {
+  width: 80%;
+}
+#team .team-cards .marketing .bottom {
+  width: 85%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+#team .team-cards .marketing .bottom .text h4 {
+  line-height: 22px;
+  font-size: 18px;
+  font-weight: 500;
+  color: rgb(128, 128, 128);
+}
+#team .team-cards .marketing .bottom .text span {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #CCCCCC;
+}
+#team .team-cards .marketing .bottom .text p {
+  padding-top: 20px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27px;
+  color: rgb(128, 128, 128);
+}
+#team .team-cards .marketing .bottom .icon {
+  font-size: 25px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+#team .team-cards .marketing .bottom .icon a {
+  padding: 9px 7px;
+  color: rgb(128, 128, 128);
+  border-radius: 50%;
+  text-decoration: none;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.services {
+  padding: 80px 0;
+}
+.services .container {
+  width: 1200px;
+  margin: auto;
+}
+.services .title {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: black;
+}
+.services .services-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  width: 100%;
+}
+.services .services-list .service-card {
+  width: 32%;
+  text-align: center;
+  display: flex;
+}
+.services .services-list .service-card .icon {
+  width: 100%;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  font-size: 28px;
+}
+.services .services-list .service-card h3 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 15px;
+}
+.services .services-list .service-card p {
+  text-align: start;
+  font-size: 15px;
+  color: #666;
+  line-height: 1.5;
+}
+.services .services-list .service-card .learn {
+  font-size: 15px;
+  color: orangered;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.services .services-list .service-card .learn:hover {
+  letter-spacing: 1px;
+}
+
 @media (min-width: 300px) and (max-width: 576px) {
   header {
     display: none;
@@ -243,6 +515,21 @@ header .containerHeader .headerSecond nav ul li a {
   #ourProducts .containerProducts .productsText {
     width: 95%;
     height: 6%;
+  }
+  #ourProducts .containerProducts .productsText span {
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 16px;
+  }
+  #ourProducts .containerProducts .productsText h1 {
+    font-weight: 900;
+    font-size: 30px;
+    line-height: 36px;
+  }
+  #ourProducts .containerProducts .productsText p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
   }
   #ourProducts .containerProducts .cards {
     grid-template-columns: 1fr;
@@ -258,5 +545,9 @@ header .containerHeader .headerSecond nav ul li a {
   }
   #ourProducts .containerProducts .cards .card .cardTexts {
     margin-bottom: 10px;
+  }
+  #team .team-cards {
+    flex-direction: column;
+    gap: 15px;
   }
 }
