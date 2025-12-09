@@ -1,0 +1,193 @@
+#ourProducts {
+    width: 100%;
+    height: 180vh;
+    font-family: "Mulish", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .containerProducts {
+        width: 65%;
+        height: 95%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: column;
+
+        .productsText {
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            width: 50%;
+            height: 12%;
+            justify-content: space-between;
+
+            span {
+                font-weight: 700;
+                font-size: 13px;
+                line-height: 16px;
+                color: #adb5bd;
+            }
+
+            h1 {
+                font-weight: 900;
+                font-size: 40px;
+                line-height: 48px;
+            }
+
+            p {
+                color: #808080;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 27px;
+            }
+        }
+
+        .cards {
+            width: 100%;
+            height: 80%;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+
+            .card {
+                width: 95%;
+                height: 95%;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                align-items: center;
+
+                .cardPhoto {
+                    width: 100%;
+                    height: 55%;
+
+                    img {
+                        width: 100%
+                    }
+
+                    ;
+                }
+
+                .cardTexts {
+                    display: flex;
+                    justify-content: space-around;
+                    align-items: center;
+                    flex-direction: column;
+                    width: 100%;
+                    height: 35%;
+                    text-align: center;
+
+                    h4 {
+                        font-weight: 500;
+                        font-size: 18px;
+                        line-height: 22px;
+                    }
+
+                    .favIcon {
+                        width: 30%;
+                        display: flex;
+                        justify-content: space-between;
+
+                        span {
+                            color: #808080;
+                            font-weight: 400;
+                            font-size: 13px;
+                            line-height: 22px;
+
+                            .fa-star {
+                                color: yellow;
+                            }
+
+                            .fa-heart {
+                                color: red;
+                            }
+                        }
+                    }
+
+                    p {
+                        color: #808080;
+                        font-weight: 400;
+                        font-size: 13px;
+                        line-height: 18px;
+                    }
+
+                    .buttons {
+                        width: 60%;
+                        height: 20%;
+                        display: flex;
+                        justify-content: space-between;
+
+                        button {
+                            width: 45%;
+                            font-weight: 900;
+                            font-size: 12px;
+                            line-height: 18px;
+                            cursor: pointer;
+                        }
+
+                        .cart {
+                            background-color: black;
+                            color: white;
+                            border: none;
+                        }
+
+                        .view {
+                            background-color: white;
+                            color: black;
+                            border: 2px solid black;
+                        }
+
+                        .cart:hover {
+                            background-color: white;
+                            color: black;
+                            border: 2px solid black;
+                        }
+
+                        .view:hover {
+                            background-color: black;
+                            color: white;
+                            border: none;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (min-width: 300px) and (max-width: 576px) {
+    header {
+        display: none;
+    }
+
+    #ourProducts {
+        height: 550vh;
+    }
+
+    #ourProducts .containerProducts {
+        width: 95%;
+    }
+
+    #ourProducts .containerProducts .productsText {
+        width: 95%;
+        height: 6%;
+    }
+
+    #ourProducts .containerProducts .cards {
+        grid-template-columns: 1fr;
+        height: 93%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #ourProducts .containerProducts .cards .card .cardPhoto {
+        width: 100%;
+        height: 55%;
+    }
+
+    #ourProducts .containerProducts .cards .card .cardTexts {
+        margin-bottom: 10px;
+    }
+}
